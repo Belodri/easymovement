@@ -1,13 +1,18 @@
 {
     "compilerOptions": {
-        "module": "ES6",
+        "module": "nodenext",
         "target": "ES2022",
         "lib": [
             "DOM",
             "ES2022"
         ],
         "allowJs": true,
-        "moduleResolution": "Node"
+        "moduleResolution": "nodenext",
+        "paths": {
+            "@client/*": ["./foundry/client/*"],
+            "@common/*": ["./foundry/common/*"]
+        },
+        "types": [ "node" ]
     },
     "exclude": [
         "node_modules", 
