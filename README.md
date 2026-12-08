@@ -25,6 +25,20 @@ This module can be installed from the Foundry VTT module browser or via manifest
     - **CTRL/CMD:** Hold CTRL (or CMD on Mac) while right-clicking to remove the last waypoint, or to cancel the drag if no waypoint remains.
 - **Movement Action Hotkeys:** Once you have assigned a movement type to a hotkey in the settings, you can use that hotkey to quickly change the movement action for all selected tokens that can use that movement type, even while you're already dragging them. 
 
+# Development Scripts
+
+### `npm run createFoundrySymlinks -- --foundry-install-path=<string>`
+
+Creates a `foundry/` directory in the repo root, containing symlinks to the `tsconfig.json` and the `client`, `common`, and `lang` directories of the foundry installation. These symlinks are referenced in `jsconfig.json` and used for type checking and Intellisense.
+
+**Example:** `npm run createFoundrySymlinks -- --foundry-install-path="C:\FoundryV14\foundryvtt"`
+
+| Argument                  | Type      |  Description |
+| :---                      | :---      | :--- |
+| `--foundry-install-path`  | `string`  | Absolute path to the Foundry installation directory. |
+
+**Windows Note:** Symlink creation might fail due to permissions if the terminal isn't running as Administrator and Windows Developer Mode isn't enabled.
+
 # Reporting Issues and Requesting Features
 
 If you are experiencing a bug or have an idea for a new feature, submit an [issue](https://github.com/belodri/easymovement/issues).

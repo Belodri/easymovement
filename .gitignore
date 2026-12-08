@@ -4,4 +4,3 @@ packs/**
 /.vscode/**
 node_modules/**
 todo.md
-foundry-config.yaml
